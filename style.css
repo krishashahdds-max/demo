@@ -1,0 +1,285 @@
+/**
+Theme Name: astra-child
+Template: astra
+Theme URI: https://wpastra.com/
+Author: Brainstorm Force
+Author URI: https://wpastra.com/about/?utm_source=theme_preview&utm_medium=author_link&utm_campaign=astra_theme
+Description: The Astra WordPress theme is lightning-fast and highly customizable. It has over 1 million downloads and the only theme in the world with 6,000+ five-star reviews! It’s ideal for professional web designers, solopreneurs, small businesses, eCommerce, membership sites and any type of website. It offers special features and templates so it works perfectly with all page builders like Spectra, Elementor, Beaver Builder, etc. Fast performance, clean code, mobile-first design and schema markup are all built-in, making the theme exceptionally SEO-friendly. It’s fully compatible with WooCommerce, SureCart and other eCommerce plugins and comes with lots of store-friendly features and templates. Astra also provides expert support for free users. A dedicated team of fully trained WordPress experts are on hand to help with every aspect of the theme. Try the live demo of Astra: https://zipwp.org/themes/astra/
+Version: 4.12.1
+**/
+* {
+    font-family: sans-serif;
+}
+
+.excerpt-line .hfe-post-title a {
+    text-decoration: none;
+}
+
+.excerpt-line .hfe-post-content {
+    display: flex;
+    flex-direction: column;
+}
+
+.excerpt-line .hfe-post-meta {
+    order: 3;
+    margin: 0;
+}
+
+.excerpt-line .hfe-post-category::before {
+    content: "\f07c";
+    /* Font Awesome tag icon */
+    font-family: "Font Awesome 5 Free";
+    /* Folder */
+    margin-right: 4px;
+
+}
+
+.excerpt-line .hfe-post-date::before {
+    content: "\f017";
+    /* Font Awesome tag icon */
+    font-family: "Font Awesome 5 Free";
+    /* Folder */
+    margin-right: 4px;
+}
+
+.excerpt-line .hfe-post-author::before {
+
+    font-family: "Font Awesome 5 Free";
+
+    margin-right: 4px;
+}
+
+.excerpt-line .hfe-post-category a {
+    text-decoration: none;
+    color: #7A7A7A;
+}
+
+.excerpt-line .hfe-post-image {
+    position: relative;
+    /* REQUIRED */
+}
+
+.excerpt-line .hfe-post-image::before {
+    content: "\f061";
+    font-family: "Font Awesome 5 Free";
+    font-weight: 900;
+    color: #ffffff;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: #353083eb;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.excerpt-line .hfe-post-image:hover::before {
+    opacity: 1;
+}
+
+.ast-single-post .entry-content a,
+.ast-comment-content a:not(.ast-comment-edit-reply-wrap a) {
+    text-decoration: none;
+}
+
+.core .hfe-breadcrumbs-home-icon,
+.hfe-breadcrumbs-text {
+    color: #000000;
+}
+
+.about_quote p::before {
+    content: "“";
+    font-size: 32px;
+    margin-right: 6px;
+    color: #e7025e;
+}
+
+.about_quote p::after {
+    content: "”";
+    font-size: 32px;
+    position: absolute;
+    top: 71%;
+    pointer-events: none;
+    color: #e7025e;
+}
+
+.about_quote p {
+    position: relative;
+    padding-right: 0.6em;
+    margin-bottom: 0 !important;
+    font-size: 20px;
+    line-height: 27px;
+    font-family: 'Libre Baskerville';
+}
+
+.wpcf7-form p {
+    margin: 0 0 18px;
+}
+
+.wpcf7-form label {
+    display: block;
+    color: #fff;
+    font-weight: 500;
+    font-size: 17px !important;
+    margin-bottom: 6px;
+}
+
+.wpcf7-form input[type="text"],
+.wpcf7-form input[type="email"],
+.wpcf7-form input[type="tel"],
+.wpcf7-form textarea {
+    width: 100%;
+    background: #ffffff;
+    border-radius: 6px;
+    border: none;
+    padding: 14px 16px;
+    font-size: 15px;
+    outline: none;
+    margin-top: 3px;
+}
+
+.wpcf7-form p:nth-child(3),
+.wpcf7-form p:nth-child(4) {
+    width: 47.5%;
+    display: inline-block;
+    vertical-align: top;
+}
+
+.wpcf7-form p:nth-child(4) {
+    margin-left: 4%;
+}
+
+@media (max-width: 767px) {
+
+    .wpcf7-form p:nth-child(3),
+    .wpcf7-form p:nth-child(4) {
+        width: 100%;
+        margin-left: 0;
+    }
+}
+
+.wpcf7-submit {
+    background: transparent !important;
+    color: #fff !important;
+    border: 2px solid #fff !important;
+    border-radius: 30px !important;
+    padding: 12px 34px;
+    font-size: 15px;
+    cursor: pointer !important;
+    transition: all 0.3s ease !important;
+}
+
+.wpcf7-submit:hover {
+    background: #ffffff !important;
+    color: #876728 !important;
+}
+
+.test .bdt-ep-review-card-carousel-content {
+    display: flex;
+    flex-direction: column;
+}
+
+.test .bdt-ep-review-card-carousel-text {
+    order: 1;
+    margin-bottom: 16px;
+}
+
+.test .bdt-ep-review-card-carousel-name {
+    order: 2;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.test .bdt-ep-review-card-carousel-job-title {
+    order: 3;
+    margin-top: 4px;
+    padding-bottom: 40px;
+}
+
+.test .bdt-ep-review-card-carousel-content::before {
+    content: "\f10d";
+    font-family: "Font Awesome 5 Free";
+    margin-right: 6px;
+    color: #A58430;
+    font-size: 20px;
+    font-weight: 600 !important;
+    width: 40px;
+    height: 40px;
+    background-color: #F9F5E5;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.elementor-widget-icon-box .elementor-icon-box-icon .elementor-icon {
+    background-color: #9C7A1F;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.elementor-widget-icon-box .elementor-icon-box-icon .elementor-icon i,
+.elementor-widget-icon-box .elementor-icon-box-icon .elementor-icon svg {
+    color: #ffffff;
+    fill: #ffffff;
+    width: 22px;
+    height: 22px;
+}
+
+.elementor-widget-icon-box .elementor-icon-box-icon .elementor-icon svg path {
+    fill: #ffffff;
+}
+
+
+.elementor-element-7ee1bfb .elementor-icon {
+    /* background: #353083; */
+    color: #ffffff;
+    padding: 22px;
+    border-radius: 50%;
+    display: inline-flex;
+    transition: transform 0.35s ease, background 0.35s ease;
+}
+
+.elementor-element-7ee1bfb .elementor-icon-box-content {
+    transition: transform 0.35s ease;
+}
+
+.elementor-element-7ee1bfb .elementor-widget-icon-box:hover .elementor-icon {
+    transform: translateY(-10px);
+}
+
+.elementor-element-7ee1bfb .elementor-widget-icon-box:hover .elementor-icon-box-content {
+    transform: translateY(-10px);
+}
+
+.elementor-icon-box-wrapper {
+    margin-top: -30px;
+}
+
+.e-n-accordion-item-title {
+    justify-content: space-between !important;
+}
+
+/* remove relative from li */
+.sols_sub .wpr-mega-menu-pos-relative {
+    position: static !important;
+}
+
+.sols_sub .wpr-sub-mega-menu {
+    left: 70% !important;
+    margin-top: 20px !important;
+    border-radius: 25px 25px 25px 25px !important;
+    transform: translateX(-50%) !important;
+}
+
+.cl h2 {
+    color: #1EB5AD;
+}
